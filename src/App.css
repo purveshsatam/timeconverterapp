@@ -1,0 +1,22 @@
+*{
+	text-align:center;
+	font-size:2.5vw;
+	font-family:Cambria;
+}
+
+body{
+	background-color:linen;
+}
+
+h1{
+	padding:2%;
+
+}
+
+.fc{
+	border:solid;
+	width:50%;
+	margin:auto;
+	padding:1%;
+	border-radius:30px;
+}
